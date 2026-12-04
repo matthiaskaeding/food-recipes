@@ -20,3 +20,7 @@ This is mainly meal prep stuff, extracted by Claude.
 ## Instant Pot
 
 - [Instant Pot Eggs](instant-pot/eggs.md)
+
+## Breakfast
+
+- [Overnight Oats](breakfast/overnight-oats.md)
