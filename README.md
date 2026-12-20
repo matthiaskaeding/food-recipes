@@ -20,6 +20,7 @@ This is mainly meal prep stuff, extracted by Claude.
 ## Instant Pot
 
 - [Instant Pot Eggs](instant-pot/eggs.md)
+- [Instant Pot Steamed Broccoli](instant-pot/steamed-broccoli.md)
 
 ## Breakfast
 
